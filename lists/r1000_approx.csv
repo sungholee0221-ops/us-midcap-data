@@ -1,490 +1,492 @@
 ticker,name,exchange,med_dollar_vol,rank
-ANT,"Anthropic, PBC - Class A Common Stock",NASDAQ,35604925273.0,1
-SKHY,SK hynix Inc. - American Depositary Shares,NASDAQ,2972768950.0,25
-IREN,IREN Limited - Ordinary Shares,NASDAQ,1563287302.0,59
-SNOW,Snowflake Inc. Common Stock,NYSE,1338753658.0,65
-CRDO,Credo Technology Group Holding Ltd - Ordinary Shares,NASDAQ,1330880964.0,66
+ANT,"Anthropic, PBC - Class A Common Stock",NASDAQ,23294120352.0,3
+SKHY,SK hynix Inc. - American Depositary Shares,NASDAQ,2972954832.0,25
+IREN,IREN Limited - Ordinary Shares,NASDAQ,1504216665.0,61
+SNOW,Snowflake Inc. Common Stock,NYSE,1345854464.0,66
+CRDO,Credo Technology Group Holding Ltd - Ordinary Shares,NASDAQ,1314227502.0,68
 CBRS,Cerebras Systems Inc. - Class A Common Stock,NASDAQ,1212384971.0,77
-NET,"Cloudflare, Inc. Class A Common Stock",NYSE,1028380804.0,94
-NU,Nu Holdings Ltd. Class A Ordinary Shares,NYSE,1024647000.0,95
-BABA,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,NYSE,932847446.0,107
-CRCL,"Circle Internet Group, Inc. Class A Common Stock",NYSE,844083240.0,120
-AAL,"American Airlines Group, Inc. - Common Stock",NASDAQ,820448545.0,124
-SPOT,Spotify Technology S.A. Ordinary Shares,NYSE,804100400.0,128
-BMNR,"BitMine Immersion Technologies, Inc. Common Stock",NYSE,780489144.0,133
+NET,"Cloudflare, Inc. Class A Common Stock",NYSE,1043111071.0,91
+NU,Nu Holdings Ltd. Class A Ordinary Shares,NYSE,966532910.0,103
+BABA,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,NYSE,883700160.0,117
+AAL,"American Airlines Group, Inc. - Common Stock",NASDAQ,813490470.0,126
+SPOT,Spotify Technology S.A. Ordinary Shares,NYSE,804100400.0,129
 AAOI,"Applied Optoelectronics, Inc. - Common Stock",NASDAQ,776283732.0,136
-CLS,"Celestica, Inc. Common Stock",NYSE,764641308.0,139
-SOFI,"SoFi Technologies, Inc.  - Common Stock",NASDAQ,716280996.0,148
-NOK,Nokia Corporation Sponsored American Depositary Shares,NYSE,679489536.0,155
-IONQ,"IonQ, Inc. Common Stock",NYSE,676199448.0,156
-NTRA,"Natera, Inc. - Common Stock",NASDAQ,578764060.0,173
-ASTS,"AST SpaceMobile, Inc. - Class A Common Stock",NASDAQ,571581010.0,178
-SHEL,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares) ,NYSE,557785333.99,183
-CDE,"Coeur Mining, Inc. Common Stock",NYSE,550081182.0,185
-ZS,"Zscaler, Inc. - Common Stock",NASDAQ,548412985.0,186
-TEAM,Atlassian Corporation  - Class A Common Stock,NASDAQ,546271432.0,188
-AXTI,AXT Inc - Common Stock,NASDAQ,545294835.0,189
-MDB,"MongoDB, Inc. - Class A Common Stock",NASDAQ,520422501.0,204
-LNG,"Cheniere Energy, Inc. Common Stock",NYSE,513704330.0,208
-HL,Hecla Mining Company Common Stock,NYSE,493675979.52000004,215
-WULF,TeraWulf Inc. - Common Stock,NASDAQ,486628878.0,220
-SAP,SAP  SE ADS,NYSE,480226602.0,224
-AZN,AstraZeneca PLC Ordinary Shares,NYSE,475741890.0,232
-SE,"Sea Limited American Depositary Shares, each representing one Class A Ordinary Share",NYSE,468631242.0,235
-CIFR,Cipher Digital Inc. - Common Stock,NASDAQ,459053208.0,241
-PBR,Petroleo Brasileiro S.A. Petrobras ADS,NYSE,447836100.0,246
-STM,STMicroelectronics N.V. Common Stock,NYSE,443132028.0,251
-RBLX,Roblox Corporation Class A Common Stock,NYSE,430820919.0,255
-APLD,Applied Digital Corporation - Common Stock,NASDAQ,418777360.0,261
-PATH,"UiPath, Inc. Class A Common Stock",NYSE,417991284.0,262
-SMTC,Semtech Corporation - Common Stock,NASDAQ,416772301.0,267
-U,Unity Software Inc. Common Stock,NYSE,414187280.00000006,268
-TSEM,Tower Semiconductor Ltd. - Ordinary Shares,NASDAQ,413630596.0,269
+CLS,"Celestica, Inc. Common Stock",NYSE,753376680.0,139
+CRCL,"Circle Internet Group, Inc. Class A Common Stock",NYSE,745080248.0,140
+BMNR,"BitMine Immersion Technologies, Inc. Common Stock",NYSE,734264564.0,143
+SOFI,"SoFi Technologies, Inc.  - Common Stock",NASDAQ,690382141.9999999,152
+IONQ,"IonQ, Inc. Common Stock",NYSE,661029257.0,160
+NOK,Nokia Corporation Sponsored American Depositary Shares,NYSE,646281214.0,163
+NTRA,"Natera, Inc. - Common Stock",NASDAQ,622353876.0,166
+ZS,"Zscaler, Inc. - Common Stock",NASDAQ,599244096.0,171
+ASTS,"AST SpaceMobile, Inc. - Class A Common Stock",NASDAQ,577747230.0,180
+AXTI,AXT Inc - Common Stock,NASDAQ,545294835.0,192
+CDE,"Coeur Mining, Inc. Common Stock",NYSE,527269643.82,204
+SHEL,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares) ,NYSE,524331482.4888,207
+LNG,"Cheniere Energy, Inc. Common Stock",NYSE,509027715.5,214
+MDB,"MongoDB, Inc. - Class A Common Stock",NASDAQ,509002810.0,215
+WULF,TeraWulf Inc. - Common Stock,NASDAQ,505942871.99999994,218
+TEAM,Atlassian Corporation  - Class A Common Stock,NASDAQ,505793720.0,219
+SAP,SAP  SE ADS,NYSE,461245620.0,238
+AZN,AstraZeneca PLC Ordinary Shares,NYSE,460624983.0,239
+HL,Hecla Mining Company Common Stock,NYSE,456898975.5,242
+RKT,"Rocket Companies, Inc. Class A Common Stock",NYSE,455678598.0,243
+STM,STMicroelectronics N.V. Common Stock,NYSE,450241820.0,246
+SE,"Sea Limited American Depositary Shares, each representing one Class A Ordinary Share",NYSE,448141011.00000006,248
+CIFR,Cipher Digital Inc. - Common Stock,NASDAQ,447222847.0,249
+PBR,Petroleo Brasileiro S.A. Petrobras ADS,NYSE,441868419.99999994,255
+APLD,Applied Digital Corporation - Common Stock,NASDAQ,436494597.00000006,257
+U,Unity Software Inc. Common Stock,NYSE,435267293.0,258
+RBLX,Roblox Corporation Class A Common Stock,NYSE,432329082.0,259
+SMTC,Semtech Corporation - Common Stock,NASDAQ,414003265.99999994,271
+TSEM,Tower Semiconductor Ltd. - Ordinary Shares,NASDAQ,413961759.0,272
 TEM,"Tempus AI, Inc. - Class A Common Stock",NASDAQ,411280641.0,274
-RKT,"Rocket Companies, Inc. Class A Common Stock",NYSE,409621107.0,278
-VALE,VALE S.A.  American Depositary Shares Each Representing one common share,NYSE,393396429.0,288
-DT,"Dynatrace, Inc. Common Stock",NYSE,392185650.0,289
-BP,BP p.l.c. Common Stock,NYSE,385119654.75,293
-RVMD,"Revolution Medicines, Inc. - Common Stock",NASDAQ,378643122.0,297
-MTSI,"MACOM Technology Solutions Holdings, Inc. - Common Stock",NASDAQ,375511794.0,301
-ENTG,"Entegris, Inc. - Common Stock",NASDAQ,366052717.18,309
-HUT,Hut 8 Corp. - Common Stock,NASDAQ,358687188.0,316
-AEM,Agnico Eagle Mines Limited Common Stock,NYSE,348640291.0,320
-FN,Fabrinet Ordinary Shares,NYSE,338342480.0,327
-BURL,"Burlington Stores, Inc. Common Stock",NYSE,335416820.00000006,331
-RIOT,"Riot Platforms, Inc. - Common Stock",NASDAQ,328866175.0,340
-ONDS,Ondas Inc - Common Stock,NASDAQ,327717150.0,341
-DKS,Dick's Sporting Goods Inc Common Stock,NYSE,327648425.0,342
-B,Barrick Mining Corporation Common Shares,NYSE,325609416.0,344
-NVT,nVent Electric plc Ordinary Shares ,NYSE,321523430.4,347
-MARA,"MARA Holdings, Inc. - Common Stock",NASDAQ,320869533.0,348
-RIVN,"Rivian Automotive, Inc. - Class A Common Stock",NASDAQ,317422212.0,351
-RBRK,"Rubrik, Inc. Class A Common Stock",NYSE,316266130.0,353
-MKSI,MKS Inc. - Common Stock,NASDAQ,315590550.0,354
-CNQ,Canadian Natural Resources Limited Common Stock,NYSE,314488980.0,358
-CTVA,"Corteva, Inc. Common Stock ",NYSE,313301881.0768,360
-VIK,Viking Holdings Ltd Ordinary Shares,NYSE,308824746.0,368
-TWST,Twist Bioscience Corporation - Common Stock,NASDAQ,308394100.0,369
-MDLN,Medline Inc. - Class A common stock,NASDAQ,303883866.0,379
-ASX,"ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two Common Shares) ",NYSE,300577680.0,382
-GH,"Guardant Health, Inc. - Common Stock",NASDAQ,294765205.0,389
-ONON,On Holding AG Class A Ordinary Shares,NYSE,293841635.0,392
-MTZ,"MasTec, Inc. Common Stock",NYSE,293734678.0,394
-TTMI,"TTM Technologies, Inc. - Common Stock",NASDAQ,292612320.0,395
-UTHR,United Therapeutics Corporation - Common Stock,NASDAQ,291786776.0,396
-SUNB,"Sunbelt Rentals Holdings, Inc. Common Stock",NYSE,291233865.0,399
-TLN,Talen Energy Corporation - Common Stock,NASDAQ,288180018.0,402
-NVS,Novartis AG Common Stock,NYSE,287857104.0,403
-HUBS,"HubSpot, Inc. Common Stock",NYSE,287543428.0,404
-INSM,Insmed Incorporated - Common Stock,NASDAQ,287361717.0,405
-CRS,Carpenter Technology Corporation Common Stock,NYSE,287303972.02,406
-SN,"SharkNinja, Inc. Ordinary Shares",NYSE,286470842.0,408
-AFRM,"Affirm Holdings, Inc. - Class A Common Stock",NASDAQ,283917416.0,412
-ARGX,argenx SE - American Depositary Shares,NASDAQ,282859200.0,414
-OKLO,Oklo Inc. Class A common stock,NYSE,280317807.0,416
-FTAI,FTAI Aviation Ltd. - Common Stock,NASDAQ,277671878.82,421
-ATI,ATI Inc. Common Stock,NYSE,273929112.0,424
-SU,Suncor Energy  Inc. Common Stock,NYSE,267522185.00000003,431
-STRL,"Sterling Infrastructure, Inc. - Common Stock",NASDAQ,267159965.00000003,432
-WCN,"Waste Connections, Inc. Common Shares",NYSE,263618434.20000002,434
-AGNC,AGNC Investment Corp. - Common Stock,NASDAQ,263452872.23999998,435
-DOCN,"DigitalOcean Holdings, Inc. Common Stock",NYSE,259492649.0,438
-TOST,"Toast, Inc. Class A Common Stock",NYSE,257966046.0,441
-FPS,"Forgent Power Solutions, Inc. Class A Common Stock",NYSE,256792815.0,444
-DKNG,DraftKings Inc. - Class A Common Stock,NASDAQ,256594146.0,445
-DINO,HF Sinclair Corporation Common Stock,NYSE,255995984.39999998,446
-CCJ,Cameco Corporation Common Stock,NYSE,254599100.0,449
-LPLA,LPL Financial Holdings Inc. - Common Stock,NASDAQ,250363753.50000003,453
-ZM,"Zoom Communications, Inc. - Class A Common Stock",NASDAQ,250042520.00000003,454
-HIMS,"Hims & Hers Health, Inc. Class A Common Stock",NYSE,247910645.0,456
-SITM,SiTime Corporation - Common Stock,NASDAQ,247209172.00000003,458
+MTSI,"MACOM Technology Solutions Holdings, Inc. - Common Stock",NASDAQ,389692100.0,288
+PATH,"UiPath, Inc. Class A Common Stock",NYSE,387265149.0,290
+ENTG,"Entegris, Inc. - Common Stock",NASDAQ,379088571.9,299
+RVMD,"Revolution Medicines, Inc. - Common Stock",NASDAQ,373946836.0,306
+VALE,VALE S.A.  American Depositary Shares Each Representing one common share,NYSE,370024660.0,307
+BP,BP p.l.c. Common Stock,NYSE,363214532.76,312
+HUT,Hut 8 Corp. - Common Stock,NASDAQ,358924500.0,314
+DT,"Dynatrace, Inc. Common Stock",NYSE,353607980.0,319
+ASX,"ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two Common Shares) ",NYSE,338226147.00000006,330
+TLN,Talen Energy Corporation - Common Stock,NASDAQ,336450268.0,333
+AEM,Agnico Eagle Mines Limited Common Stock,NYSE,334550962.8,335
+MDLN,Medline Inc. - Class A common stock,NASDAQ,332886033.0,337
+RIOT,"Riot Platforms, Inc. - Common Stock",NASDAQ,330383470.0,340
+FN,Fabrinet Ordinary Shares,NYSE,325287809.0,345
+BURL,"Burlington Stores, Inc. Common Stock",NYSE,325240512.0,346
+B,Barrick Mining Corporation Common Shares,NYSE,325194776.71999997,347
+VIK,Viking Holdings Ltd Ordinary Shares,NYSE,321910300.0,348
+RIVN,"Rivian Automotive, Inc. - Class A Common Stock",NASDAQ,317422212.0,354
+RBRK,"Rubrik, Inc. Class A Common Stock",NYSE,316266130.0,357
+INSM,Insmed Incorporated - Common Stock,NASDAQ,315446067.0,359
+MARA,"MARA Holdings, Inc. - Common Stock",NASDAQ,313248342.0,365
+MKSI,MKS Inc. - Common Stock,NASDAQ,312090451.29,367
+DKS,Dick's Sporting Goods Inc Common Stock,NYSE,311744432.0,368
+TWST,Twist Bioscience Corporation - Common Stock,NASDAQ,308394100.0,377
+CNQ,Canadian Natural Resources Limited Common Stock,NYSE,307138569.0,378
+NVT,nVent Electric plc Ordinary Shares ,NYSE,304573717.92,381
+ONDS,Ondas Inc - Common Stock,NASDAQ,294865544.0,393
+GH,"Guardant Health, Inc. - Common Stock",NASDAQ,294765205.0,394
+ARGX,argenx SE - American Depositary Shares,NASDAQ,294035427.0,395
+ONON,On Holding AG Class A Ordinary Shares,NYSE,293841635.0,396
+UTHR,United Therapeutics Corporation - Common Stock,NASDAQ,292540500.0,398
+MTZ,"MasTec, Inc. Common Stock",NYSE,292514022.0,399
+SN,"SharkNinja, Inc. Ordinary Shares",NYSE,291585390.0,400
+TTMI,"TTM Technologies, Inc. - Common Stock",NASDAQ,291090560.0,401
+NVS,Novartis AG Common Stock,NYSE,290027010.0,403
+CRS,Carpenter Technology Corporation Common Stock,NYSE,287303972.02,404
+SITM,SiTime Corporation - Common Stock,NASDAQ,283428225.0,411
+AFRM,"Affirm Holdings, Inc. - Class A Common Stock",NASDAQ,279596575.0,414
+SUNB,"Sunbelt Rentals Holdings, Inc. Common Stock",NYSE,279131496.0,415
+FTAI,FTAI Aviation Ltd. - Common Stock,NASDAQ,277671878.82,417
+CTVA,"Corteva, Inc. Common Stock ",NYSE,276213205.4227,420
+SU,Suncor Energy  Inc. Common Stock,NYSE,275753718.75,422
+ATI,ATI Inc. Common Stock,NYSE,275690640.0,423
+WCN,"Waste Connections, Inc. Common Shares",NYSE,273365152.56,425
+HUBS,"HubSpot, Inc. Common Stock",NYSE,270840158.0,430
+STRL,"Sterling Infrastructure, Inc. - Common Stock",NASDAQ,268511880.0,433
+OKLO,Oklo Inc. Class A common stock,NYSE,267491095.0,435
+AGNC,AGNC Investment Corp. - Common Stock,NASDAQ,262997792.8,440
+DOCN,"DigitalOcean Holdings, Inc. Common Stock",NYSE,260815698.99999997,441
+TOST,"Toast, Inc. Class A Common Stock",NYSE,256878090.0,447
+FPS,"Forgent Power Solutions, Inc. Class A Common Stock",NYSE,256792815.0,448
+DKNG,DraftKings Inc. - Class A Common Stock,NASDAQ,256594146.0,449
+ZM,"Zoom Communications, Inc. - Class A Common Stock",NASDAQ,254153806.8,450
+DINO,HF Sinclair Corporation Common Stock,NYSE,253579406.51999998,451
+CCJ,Cameco Corporation Common Stock,NYSE,245830262.0,460
 BTI,"British American Tobacco  Industries, p.l.c. Common Stock ADR",NYSE,245797016.0,461
-MOD,"Modexus Solutions, Inc. Common Stock",NYSE,241532655.0,469
-ROIV,Roivant Sciences Ltd. - Common Shares,NASDAQ,240447400.0,471
-FIG,"Figma, Inc. Class A Common Stock",NYSE,237134109.0,476
-EAT,"Brinker International, Inc. Common Stock",NYSE,233444757.0,482
-BHP,BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares),NYSE,232232508.0,485
-PINS,"Pinterest, Inc. Class A Common Stock",NYSE,231984604.0,486
-RIG,Transocean Ltd (Switzerland) Common Stock,NYSE,231726336.0,487
-WPM,Wheaton Precious Metals Corp Common Shares (Canada),NYSE,230536438.44,489
-MP,MP Materials Corp. Common Stock,NYSE,229889775.0,490
-ETSY,"Etsy, Inc. Common Stock",NYSE,229306320.0,491
-TEVA,Teva Pharmaceutical Industries Limited Ordinary Shares,NYSE,228552750.0,494
-TTD,"The Trade Desk, Inc. - Class A Common Stock",NASDAQ,226742977.0,496
-W,Wayfair Inc. Class A Common Stock,NYSE,223467660.0,500
-ONTO,Onto Innovation Inc. Common Stock,NYSE,222956006.0,502
-FIVE,"Five Below, Inc. - Common Stock",NASDAQ,222646856.0,504
-FLUT,Flutter Entertainment plc Ordinary Shares,NYSE,221906230.0,506
-QXO,"QXO, Inc. Common Stock",NYSE,220290492.0,507
-WWD,"Woodward, Inc. - Common Stock",NASDAQ,218101261.95000002,508
-HDB,HDFC Bank Limited Common Stock,NYSE,217197030.0,509
-FWONK,Liberty Media Corporation - Series C Common Stock,NASDAQ,216929664.0,510
-ENB,Enbridge Inc Common Stock,NYSE,216877207.94,511
-JHX,James Hardie Industries plc. Ordinary Shares,NYSE,216694821.99999997,514
-TXG,"10x Genomics, Inc. - Common Stock",NASDAQ,216080633.0,515
-S,"SentinelOne, Inc. Class A Common Stock",NYSE,216074250.00000003,516
-ASST,"Strive, Inc. - Class A Common Stock",NASDAQ,214590269.0,518
-AU,AngloGold Ashanti PLC Ordinary Shares,NYSE,214214133.0,519
+ROIV,Roivant Sciences Ltd. - Common Shares,NASDAQ,243446398.0,466
+LPLA,LPL Financial Holdings Inc. - Common Stock,NASDAQ,242549016.0,467
+TEVA,Teva Pharmaceutical Industries Limited Ordinary Shares,NYSE,239466786.0,470
+PINS,"Pinterest, Inc. Class A Common Stock",NYSE,238915824.99999997,472
+RIG,Transocean Ltd (Switzerland) Common Stock,NYSE,237841695.0,475
+HIMS,"Hims & Hers Health, Inc. Class A Common Stock",NYSE,237259122.0,477
+FWONK,Liberty Media Corporation - Series C Common Stock,NASDAQ,236917080.0,478
+BHP,BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares),NYSE,235531460.0,481
+ETSY,"Etsy, Inc. Common Stock",NYSE,235328248.00000003,482
+EAT,"Brinker International, Inc. Common Stock",NYSE,234393215.0,483
+S,"SentinelOne, Inc. Class A Common Stock",NYSE,234103752.0,484
+MP,MP Materials Corp. Common Stock,NYSE,233129736.0,485
+MOD,"Modexus Solutions, Inc. Common Stock",NYSE,232214288.0,487
+WWD,"Woodward, Inc. - Common Stock",NASDAQ,231971829.75,489
+LSCC,Lattice Semiconductor Corporation - Common Stock,NASDAQ,228188290.0,495
+NLY,Annaly Capital Management Inc. Common Stock,NYSE,224681250.0,499
+FIG,"Figma, Inc. Class A Common Stock",NYSE,221992100.99999997,503
+QXO,"QXO, Inc. Common Stock",NYSE,221202657.0,505
+W,Wayfair Inc. Class A Common Stock,NYSE,221077877.0,507
+ONTO,Onto Innovation Inc. Common Stock,NYSE,220897344.0,509
+TTD,"The Trade Desk, Inc. - Class A Common Stock",NASDAQ,219190356.0,511
+JHX,James Hardie Industries plc. Ordinary Shares,NYSE,217407060.0,513
+HDB,HDFC Bank Limited Common Stock,NYSE,217197030.0,514
+TXG,"10x Genomics, Inc. - Common Stock",NASDAQ,216080633.0,516
+FIVE,"Five Below, Inc. - Common Stock",NASDAQ,215796198.0,517
+WPM,Wheaton Precious Metals Corp Common Shares (Canada),NYSE,214408520.64000002,519
 HALO,"Halozyme Therapeutics, Inc. - Common Stock",NASDAQ,214183314.0,520
-SMR,NuScale Power Corporation Class A Common Stock,NYSE,212725728.0,525
-UMC,United Microelectronics Corporation (NEW) Common Stock,NYSE,211612110.0,526
-SNAP,Snap Inc. Class A Common Stock,NYSE,211204323.0,527
-PBF,PBF Energy Inc. Class A Common Stock,NYSE,210387100.60000002,529
-RY,Royal Bank Of Canada Common Stock,NYSE,208647468.12,530
-LSCC,Lattice Semiconductor Corporation - Common Stock,NASDAQ,208260234.0,531
-KNX,Knight-Swift Transportation Holdings Inc.,NYSE,208167514.0,532
-USFD,US Foods Holding Corp. Common Stock,NYSE,207523590.0,536
-NLY,Annaly Capital Management Inc. Common Stock,NYSE,206794787.85,538
-QSR,Restaurant Brands International Inc. Common Shares,NYSE,205762095.0,540
-PR,Permian Resources Corporation Class A Common Stock,NYSE,204811178.04,542
-GME,GameStop Corporation Common Stock,NYSE,204755887.0,543
-UL,Unilever PLC American Depositary Shares (each representing One Ordinary Share),NYSE,202180589.42999998,546
-CPNG,"Coupang, Inc. Class A Common Stock",NYSE,201800094.0,548
+FLUT,Flutter Entertainment plc Ordinary Shares,NYSE,211787557.0,524
+UMC,United Microelectronics Corporation (NEW) Common Stock,NYSE,211612110.0,525
+SNAP,Snap Inc. Class A Common Stock,NYSE,207287012.0,533
+QSR,Restaurant Brands International Inc. Common Shares,NYSE,205762095.0,535
+AU,AngloGold Ashanti PLC Ordinary Shares,NYSE,205544389.12,536
+WCC,"WESCO International, Inc. Common Stock",NYSE,204950412.0,537
+ASST,"Strive, Inc. - Class A Common Stock",NASDAQ,204901514.0,538
+GME,GameStop Corporation Common Stock,NYSE,204510172.0,539
+GRAB,Grab Holdings Limited - Class A Ordinary Shares,NASDAQ,203966240.0,541
+PR,Permian Resources Corporation Class A Common Stock,NYSE,202758933.0,543
+RPRX,Royalty Pharma plc - Class A Ordinary Shares,NASDAQ,202433378.29999998,544
+KNX,Knight-Swift Transportation Holdings Inc.,NYSE,202355898.0,545
+SCCO,Southern Copper Corporation Common Stock,NYSE,201556319.9886,546
+USFD,US Foods Holding Corp. Common Stock,NYSE,201423873.0,547
 RIO,Rio Tinto Plc Common Stock,NYSE,201034560.0,549
-BIDU,"Baidu, Inc. - American Depositary Shares, each representing 8 ordinary share",NASDAQ,200863584.0,550
-RGTI,"Rigetti Computing, Inc.  - Common stock",NASDAQ,200090638.0,552
-QBTS,D-Wave Quantum Inc. - Common Stock,NASDAQ,199256840.0,553
-GRAB,Grab Holdings Limited - Class A Ordinary Shares,NASDAQ,198443102.0,555
-CORZ,"Core Scientific, Inc. - Common Stock",NASDAQ,198389113.00000003,556
-SGI,Somnigroup International Inc. Common Stock,NYSE,197563738.68,558
-CW,Curtiss-Wright Corporation Common Stock,NYSE,197141849.44,560
-SCCO,Southern Copper Corporation Common Stock,NYSE,196544621.1076,561
-XPO,"XPO, Inc. Common Stock",NYSE,195795600.0,562
-MXL,"MaxLinear, Inc - Common Stock",NASDAQ,195559434.0,564
-CVE,Cenovus Energy Inc Common Stock,NYSE,195409288.0,565
+PBF,PBF Energy Inc. Class A Common Stock,NYSE,200604948.66,550
+NBIX,"Neurocrine Biosciences, Inc. - Common Stock",NASDAQ,199427788.0,551
+XPO,"XPO, Inc. Common Stock",NYSE,199221066.0,552
+UL,Unilever PLC American Depositary Shares (each representing One Ordinary Share),NYSE,199096067.51999998,553
+CPNG,"Coupang, Inc. Class A Common Stock",NYSE,198812595.0,556
+ENB,Enbridge Inc Common Stock,NYSE,198282720.20000002,558
+JD,"JD.com, Inc. - American Depositary Shares",NASDAQ,196760820.0,560
+MXL,"MaxLinear, Inc - Common Stock",NASDAQ,195559434.0,562
+BIDU,"Baidu, Inc. - American Depositary Shares, each representing 8 ordinary share",NASDAQ,195234948.0,565
 FTI,TechnipFMC plc Ordinary Share,NYSE,195183522.29999998,566
-WCC,"WESCO International, Inc. Common Stock",NYSE,192481728.0,571
-GFS,GlobalFoundries Inc. - Ordinary Share,NASDAQ,191932770.6,573
-OVV,Ovintiv Inc. (DE),NYSE,191130257.0,574
-KGC,Kinross Gold Corporation Common Stock,NYSE,190949167.2,576
-RPRX,Royalty Pharma plc - Class A Ordinary Shares,NASDAQ,190328064.3,578
-CNH,CNH Industrial N.V. Common Shares,NYSE,190114872.0,579
-INFY,Infosys Limited American Depositary Shares,NYSE,188102696.0,581
-FRO,Frontline Plc Ordinary Shares,NYSE,185747952.39000002,583
-RGEN,Repligen Corporation - Common Stock,NASDAQ,185616951.0,584
-TRU,TransUnion Common Stock,NYSE,185387481.99999997,586
-JD,"JD.com, Inc. - American Depositary Shares",NASDAQ,184810400.0,587
-AEHR,Aehr Test Systems - Common Stock,NASDAQ,184408420.0,588
-TXRH,"Texas Roadhouse, Inc. - Common Stock",NASDAQ,184350270.0,589
-DOCU,"DocuSign, Inc. - Common Stock",NASDAQ,183325268.0,590
-TECK,Teck Resources Ltd Ordinary Shares,NYSE,182774521.32,591
-AMKR,"Amkor Technology, Inc. - Common Stock",NASDAQ,182390064.0,592
-AS,"Amer Sports, Inc. Ordinary Shares",NYSE,182097810.0,593
-CELH,"Celsius Holdings, Inc. - Common Stock",NASDAQ,181666771.0,596
-GWRE,"Guidewire Software, Inc. Common Stock",NYSE,180587088.0,597
-BN,Brookfield Corporation Class A Limited Voting Shares,NYSE,180560718.0,598
-CART,Maplebear Inc. - Common Stock,NASDAQ,180394687.0,599
-RRX,Regal Rexnord Corporation Common Stock,NYSE,179613816.0,604
-AVAV,"AeroVironment, Inc. - Common Stock",NASDAQ,179503254.0,605
-CLF,Cleveland-Cliffs Inc. Common Stock,NYSE,179438778.0,606
-NBIX,"Neurocrine Biosciences, Inc. - Common Stock",NASDAQ,179034690.0,607
-THC,Tenet Healthcare Corporation Common Stock,NYSE,178951228.0,608
-FROG,JFrog Ltd. - Ordinary shares,NASDAQ,178699160.0,611
-NXT,Nextpower Inc. - Common Stock,NASDAQ,178207428.0,614
-SIMO,"Silicon Motion Technology Corporation - American Depositary Shares, each representing four ordinary shares",NASDAQ,178160472.0,615
-KTOS,"Kratos Defense & Security Solutions, Inc. - Common Stock",NASDAQ,177484164.0,618
-ZETA,Zeta Global Holdings Corp. Class A Common Stock,NYSE,177461670.00000003,619
-BBIO,"BridgeBio Pharma, Inc. - Common Stock",NASDAQ,177142644.0,623
-IOT,Samsara Inc. Class A Common Stock,NYSE,176906562.0,624
-ANF,Abercrombie & Fitch Company Common Stock,NYSE,176872842.0,625
-VIAV,Viavi Solutions Inc. - Common Stock,NASDAQ,175244445.0,627
-AER,AerCap Holdings N.V. Ordinary Shares,NYSE,174819974.42000002,628
-HNGE,"Hinge Health, Inc. Class A Common Stock",NYSE,174362944.0,629
-VG,"Venture Global, Inc. Class A common stock",NYSE,174007197.0,632
-GTLB,GitLab Inc. - Class A Common Stock,NASDAQ,173482857.0,633
-BUD,Anheuser-Busch Inbev SA Sponsored ADR (Belgium),NYSE,173367830.16,634
-CLSK,"CleanSpark, Inc. - Common Stock",NASDAQ,172682160.0,637
-BROS,Dutch Bros Inc. Class A Common Stock,NYSE,172402480.0,638
-ESTC,Elastic N.V. Ordinary Shares,NYSE,172359320.0,639
-SNX,TD SYNNEX Corporation Common Stock,NYSE,171970547.86,640
-CAVA,"CAVA Group, Inc. Common Stock",NYSE,171359010.0,641
-EQNR,Equinor ASA,NYSE,170291811.44,643
-AA,Alcoa Corporation Common Stock ,NYSE,170142817.0,644
-JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ,169207158.0,645
-CP,Canadian Pacific Kansas City Limited Common Shares,NYSE,169123572.0,646
-PAAS,Pan American Silver Corp. Common Stock,NYSE,168907552.0,647
-BJ,"BJ's Wholesale Club Holdings, Inc. Common Stock",NYSE,168117309.0,648
-ASND,Ascendis Pharma A/S - Ordinary Share,NASDAQ,167855324.00000003,649
-USAR,"USA Rare Earth, Inc. - Common Stock",NASDAQ,167452334.0,651
-OWL,Blue Owl Capital Inc. Class A Common Stock,NYSE,166977360.0,652
-PURR,Hyperliquid Strategies Inc - Common Stock,NASDAQ,166774105.0,653
-XP,XP Inc. - Class A Common Stock,NASDAQ,166522608.0,654
-AG,First Majestic Silver Corp. Ordinary Shares (Canada),NYSE,166369637.79999998,655
-SEI,"Solaris Energy Infrastructure, Inc. Class A Common Stock",NYSE,165514695.28,656
-TD,Toronto Dominion Bank (The) Common Stock,NYSE,163692600.0,660
-HLN,Haleon plc American Depositary Shares (Each representing two Ordinary Shares),NYSE,162914433.0,662
-CHWY,"Chewy, Inc. Class A Common Stock",NYSE,159839406.0,667
-VICR,Vicor Corporation - Common Stock,NASDAQ,159695214.0,669
-GSK,GSK plc American Depositary Shares (Each representing two Ordinary Shares),NYSE,159427098.0,670
-ICLR,ICON plc - Ordinary Shares,NASDAQ,159102960.0,671
-IBN,ICICI Bank Limited Common Stock,NYSE,158955624.0,672
-FNV,Franco-Nevada Corporation,NYSE,158451425.0,673
-ITT,ITT Inc. Common Stock ,NYSE,158319180.0,674
-LYFT,"Lyft, Inc. - Class A Common Stock",NASDAQ,158156778.0,675
-NTNX,"Nutanix, Inc. - Class A Common Stock",NASDAQ,158147901.0,676
-GKOS,Glaukos Corporation Common Stock,NYSE,157588183.0,677
-RMBS,"Rambus, Inc. - Common Stock",NASDAQ,157202496.0,678
-WSO,"Watsco, Inc. Common Stock",NYSE,157068219.0,679
-BWXT,"BWX Technologies, Inc. Common Stock",NYSE,156761922.6,680
-BRK-A,Berkshire Hathaway Inc. Common Stock,NYSE,156070000.0,682
-DY,"Dycom Industries, Inc. Common Stock",NYSE,155470248.0,684
-OSCR,"Oscar Health, Inc. Class A Common Stock",NYSE,154690744.0,685
-CAG,"ConAgra Brands, Inc. Common Stock",NYSE,154379995.8,686
-GFL,"GFL Environmental Inc. Subordinate voting shares, no par value",NYSE,154273358.95999998,687
-PAYC,"Paycom Software, Inc. Common Stock",NYSE,153127551.0,688
-CHKP,Check Point Software Technologies Ltd. - Ordinary Shares,NASDAQ,152687368.0,689
-ENPH,"Enphase Energy, Inc. - Common Stock",NASDAQ,152486655.0,690
-PCOR,"Procore Technologies, Inc. Common Stock",NYSE,151828908.0,692
-WING,Wingstop Inc. - Common Stock,NASDAQ,150639295.17000002,693
-CAKE,The Cheesecake Factory Incorporated - Common Stock,NASDAQ,149833640.0,696
-TW,Tradeweb Markets Inc. - Class A Common Stock,NASDAQ,149597376.0,698
-HSBC,"HSBC Holdings, plc. Common Stock",NYSE,149445600.75,699
-NTR,Nutrien Ltd. Common Shares,NYSE,148972014.0,702
-CHYM,"Chime Financial, Inc. - Class A Common Stock",NASDAQ,148499130.0,703
-QLYS,"Qualys, Inc. - Common Stock",NASDAQ,148188116.0,705
-CACI,"CACI International, Inc. Class A Common Stock",NYSE,147931920.0,706
-RACE,Ferrari N.V. Common Shares,NYSE,147764224.0,707
-TRP,TC Energy Corporation Common Stock,NYSE,147757566.0,708
-AHR,"American Healthcare REIT, Inc. Common Stock",NYSE,147748968.88,709
-CSL,Carlisle Companies Incorporated Common Stock,NYSE,147718595.97,710
-DUOL,"Duolingo, Inc. - Class A Common Stock",NASDAQ,147264624.0,712
-AMRZ,Amrize Ltd Ordinary Shares,NYSE,147030344.95,713
-GMAB,Genmab A/S - American Depositary Shares,NASDAQ,146664100.0,714
-RGLD,"Royal Gold, Inc. - Common Stock",NASDAQ,145720732.0,715
-CPB,The Campbell's Company - Common Stock,NASDAQ,145334981.0,718
-MOH,Molina Healthcare Inc Common Stock,NYSE,145182274.0,719
-ALLY,Ally Financial Inc. Common Stock,NYSE,144393704.16,720
-CRBG,Corebridge Financial Inc. Common Stock,NYSE,143884020.0,721
-UNM,Unum Group Common Stock,NYSE,143556744.0,722
-SFM,"Sprouts Farmers Market, Inc. - Common Stock",NASDAQ,142416951.0,725
-AUR,"Aurora Innovation, Inc.  - Class A Common Stock",NASDAQ,142261635.0,726
-MEDP,"Medpace Holdings, Inc. - Common Stock",NASDAQ,141785408.0,727
-HEI,Heico Corporation Common Stock,NYSE,141785390.0,728
-EVR,Evercore Inc. Class A Common Stock,NYSE,141421572.0,730
-OLLI,"Ollie's Bargain Outlet Holdings, Inc. - Common Stock",NASDAQ,141105195.0,732
-FORM,"FormFactor, Inc. - Common Stock",NASDAQ,140795358.0,733
-AEIS,"Advanced Energy Industries, Inc. - Common Stock",NASDAQ,140765604.16,734
-AR,Antero Resources Corporation Common Stock,NYSE,140143488.0,736
-ESI,Element Solutions Inc. Common Stock,NYSE,139650674.0,737
-MHK,"Mohawk Industries, Inc. Common Stock",NYSE,139274824.0,740
-COMP,"Compass, Inc. Class A Common Stock",NYSE,139032933.0,741
-TENB,"Tenable Holdings, Inc. - Common Stock",NASDAQ,138606372.0,743
-FCNCA,"First Citizens BancShares, Inc. - Class A Common Stock",NASDAQ,138063534.0,745
-MDGL,"Madrigal Pharmaceuticals, Inc. - Common Stock",NASDAQ,138060663.0,746
-VSXY,Victorias Secret & Co. Common Stock ,NYSE,137819463.0,747
-ELF,"e.l.f. Beauty, Inc. Common Stock",NYSE,137481915.0,749
-TOL,"Toll Brothers, Inc. Common Stock",NYSE,137345040.0,751
-GAP,"Gap, Inc. (The) Common Stock",NYSE,137180449.0,752
-MTCH,"Match Group, Inc. - Common Stock",NASDAQ,136754950.0,753
-CLH,"Clean Harbors, Inc. Common Stock",NYSE,136575900.0,755
-NYT,New York Times Company (The) Common Stock,NYSE,136094112.0,756
-AXSM,"Axsome Therapeutics, Inc. - Common Stock",NASDAQ,135530292.0,758
-GFI,Gold Fields Limited American Depositary Shares,NYSE,135488844.0,759
-VFC,V.F. Corporation Common Stock,NYSE,135442032.0,760
-RBA,"RB Global, Inc. Common Stock",NYSE,135282136.0,762
-TTE,TotalEnergies SE Ordinary Shares,NYSE,135077921.70000002,763
-CNI,Canadian National Railway Company Common Stock,NYSE,135070920.0,764
-BWA,BorgWarner Inc. Common Stock,NYSE,134880924.0,765
-PL,Planet Labs PBC Class A Common Stock,NYSE,134318394.0,767
-M,Macy's Inc Common Stock,NYSE,134155273.0,769
-STLA,Stellantis N.V. Common Shares,NYSE,133601325.0,770
-EXEL,"Exelixis, Inc. - Common Stock",NASDAQ,133331886.0,773
-IOVA,"Iovance Biotherapeutics, Inc. - Common Stock",NASDAQ,132625584.0,776
-DBX,"Dropbox, Inc. - Class A Common Stock",NASDAQ,132610181.99999999,777
-MANH,"Manhattan Associates, Inc. - Common Stock",NASDAQ,132575558.0,778
-SANM,Sanmina Corporation - Common Stock,NASDAQ,132138973.99999999,781
-ARMK,Aramark Common Stock,NYSE,131717256.0,783
-EQH,"Equitable Holdings, Inc. Common Stock",NYSE,131513594.52,785
-CROX,"Crocs, Inc. - Common Stock",NASDAQ,131377932.0,786
-RBC,RBC Bearings Incorporated Common Stock,NYSE,131222176.0,787
-JLL,Jones Lang LaSalle Incorporated Common Stock,NYSE,130941586.0,788
-BMRN,BioMarin Pharmaceutical Inc. - Common Stock,NASDAQ,130897648.0,789
-BTSG,"BrightSpring Health Services, Inc. - Common Stock",NASDAQ,130635990.0,790
-BLDR,"Builders FirstSource, Inc. Common Stock",NYSE,130325835.0,791
-EQX,Equinox Gold Corp. Common Shares,NYSE American,130244000.0,792
-IONS,"Ionis Pharmaceuticals, Inc. - Common Stock",NASDAQ,129989375.99999999,793
-DAR,Darling Ingredients Inc. Common Stock,NYSE,129955914.00000001,794
-PRAX,"Praxis Precision Medicines, Inc. - Common Stock",NASDAQ,129919383.0,795
-BRKR,Bruker Corporation - Common Stock,NASDAQ,129853800.0,796
-EPAM,"EPAM Systems, Inc. Common Stock",NYSE,129732836.0,797
-PFGC,Performance Food Group Company Common Stock,NYSE,129596784.0,798
-GGG,Graco Inc. Common Stock,NYSE,129515752.80000001,799
-MUSA,Murphy USA Inc. Common Stock,NYSE,129088593.0,800
-BAM,Brookfield Asset Management Inc Class A Limited Voting Shares,NYSE,128069774.0,802
-SUI,"Sun Communities, Inc. Common Stock",NYSE,127866461.28,803
-FIGR,"Figure Technology Solutions, Inc. - Class A Common Stock",NASDAQ,127526684.00000001,804
-SOLS,Solstice Advanced Materials Inc. - Common Stock,NASDAQ,127226147.0,805
-FHN,First Horizon Corporation Common Stock,NYSE,126986704.0,806
-NVTS,Navitas Semiconductor Corporation - Common Stock,NASDAQ,126789942.0,807
-MKTX,"MarketAxess Holdings, Inc. - Common Stock",NASDAQ,126561696.16999999,808
-H,Hyatt Hotels Corporation Class A Common Stock,NYSE,126468656.61000001,809
-BAP,Credicorp Ltd. Common Stock,NYSE,126426715.0,810
-AVTR,"Avantor, Inc. Common Stock",NYSE,126411690.0,811
-ONC,BeOne Medicines Ltd. - American Depositary Shares,NASDAQ,126071778.0,813
-POOL,Pool Corporation - Common Stock,NASDAQ,126003907.05,814
-CZR,"Caesars Entertainment, Inc. - Common Stock",NASDAQ,125963472.0,815
-VSAT,"ViaSat, Inc. - Common Stock",NASDAQ,125904384.00000001,816
-FND,"Floor & Decor Holdings, Inc. Common Stock",NYSE,125326980.0,817
-OC,Owens Corning Inc Common Stock New,NYSE,125249252.0,818
-JOBY,"Joby Aviation, Inc. Common Stock",NYSE,125036730.0,819
-BBWI,"Bath & Body Works, Inc.",NYSE,124749410.68,820
-BAH,Booz Allen Hamilton Holding Corporation Common Stock,NYSE,124027490.41000001,821
-TCOM,Trip.com Group Limited - American Depositary Shares,NASDAQ,123602893.0,822
-KMX,CarMax Inc,NYSE,122904318.0,824
-CG,The Carlyle Group Inc. - Common Stock,NASDAQ,122722033.4,825
-FSLY,"Fastly, Inc. - Class A Common Stock",NASDAQ,122258940.00000001,826
-TAP,Molson Coors Beverage Company Class B Common Stock,NYSE,122009695.99999999,827
-BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,NYSE,121925504.0,828
-RNR,RenaissanceRe Holdings Ltd. Common Stock,NYSE,121667382.0,829
-GLXY,Galaxy Digital Inc. - Class A common stock,NASDAQ,121193324.0,830
-DK,"Delek US Holdings, Inc. Common Stock",NYSE,121183641.80000001,831
-TTAN,"ServiceTitan, Inc. - Class A Common Stock",NASDAQ,120997784.0,832
-SNY,Sanofi - American Depositary Shares,NASDAQ,120517010.99999999,833
-TPG,TPG Inc. - Class A Common Stock,NASDAQ,119045741.1,835
-BTG,B2Gold Corp Common shares (Canada),NYSE American,118788736.0,836
-LTH,"Life Time Group Holdings, Inc. Common Stock",NYSE,118334183.99999999,837
-NTSK,"Netskope, Inc. - Class A Common Stock",NASDAQ,117851800.0,838
-SAIA,"Saia, Inc. - Common Stock",NASDAQ,117835084.99999999,839
-MKL,Markel Group Inc. Common Stock,NYSE,117632963.7,840
-SSNC,"SS&C Technologies Holdings, Inc. - Common Stock",NASDAQ,117074614.0,841
-BCS,Barclays PLC Common Stock,NYSE,116710972.0,842
-ACHR,Archer Aviation Inc. Class A Common Stock,NYSE,116491370.00000001,844
-RRC,Range Resources Corporation Common Stock,NYSE,116066820.0,845
-DTM,"DT Midstream, Inc. Common Stock ",NYSE,115505700.83,847
-CYTK,"Cytokinetics, Incorporated - Common Stock",NASDAQ,115498001.00000001,848
-RPM,RPM International Inc. Common Stock,NYSE,114881925.56,849
-FLS,Flowserve Corporation Common Stock,NYSE,114788520.00000001,850
-ALC,Alcon Inc. Ordinary Shares,NYSE,114777280.0,851
-ELAN,Elanco Animal Health Incorporated Common Stock,NYSE,114350150.0,852
-CAI,"Caris Life Sciences, Inc. - Common Stock",NASDAQ,113828169.0,853
-EHC,Encompass Health Corporation Common Stock,NYSE,113543595.0,855
-KRMN,Karman Holdings Inc. Common Stock,NYSE,113170686.0,857
-Z,"Zillow Group, Inc. - Class C Capital Stock",NASDAQ,113091300.0,858
-ALK,"Alaska Air Group, Inc. Common Stock",NYSE,112988788.0,859
-EPD,Enterprise Products Partners L.P. Common Stock,NYSE,112694214.0,860
-AVT,"Avnet, Inc. - Common Stock",NASDAQ,112573780.0,861
-BBD,Banco Bradesco Sa American Depositary Shares,NYSE,112543640.0,862
-MSGK,MSG Knickerbockers Corp. Class A Common Stock,NYSE,112522109.29679999,863
-APG,APi Group Corporation Common Stock,NYSE,111932010.0,864
-RNG,"RingCentral, Inc. Class A Common Stock",NYSE,111518367.0,865
-EGO,Eldorado Gold Corporation Ordinary Shares,NYSE,111469204.0,866
-SIRI,SiriusXM Holdings Inc. - Common Stock,NASDAQ,111358230.24000001,867
-NIO,"NIO Inc. American depositary shares, each  representing one Class A ordinary share",NYSE,111289000.00000001,868
-SM,SM Energy Company Common Stock,NYSE,111200692.0,869
-AGX,"Argan, Inc. Common Stock",NYSE,111029709.27,870
-PEN,"Penumbra, Inc. Common Stock",NYSE,110942480.0,871
-QGEN,Qiagen N.V. Common Shares,NYSE,109738550.0,873
-GMED,"Globus Medical, Inc. Class A Common Stock",NYSE,109422684.0,874
-RS,"Reliance, Inc. Common Stock",NYSE,109303694.2,876
-BB,BlackBerry Limited Common Stock,NYSE,108855008.00000001,877
-HBM,Hudbay Minerals Inc. Ordinary Shares (Canada),NYSE,108730776.0,878
-GLPI,"Gaming and Leisure Properties, Inc. - Common Stock",NASDAQ,108613560.00000001,879
-ARWR,"Arrowhead Pharmaceuticals, Inc. - Common Stock",NASDAQ,108402678.0,880
-ADC,Agree Realty Corporation Common Stock,NYSE,107892345.6,881
-NEU,NewMarket Corp Common Stock,NYSE,107524816.0,883
-NVMI,Nova Ltd. - Ordinary Shares,NASDAQ,107060018.0,884
-RDW,Redwire Corporation Common Stock,NYSE,106709933.0,885
-CCC,CCC Intelligent Solutions Holdings Inc. - Common Stock,NASDAQ,106654767.0,886
-DAVE,Dave Inc.  - Class A Common Stock,NASDAQ,106476084.0,887
-RGA,"Reinsurance Group of America, Incorporated Common Stock",NYSE,105660509.7,890
-WPC,W. P. Carey Inc. REIT,NYSE,105593894.00000001,891
-AGI,Alamos Gold Inc. Class A Common Shares,NYSE,105479757.0,893
-FNF,"Fidelity National Financial, Inc. Common Stock",NYSE,105225202.0,894
-AMG,"Affiliated Managers Group, Inc. Common Stock",NYSE,104929082.5,895
-ELS,"Equity Lifestyle Properties, Inc. Common Stock",NYSE,104550768.0,896
-ABVX,Abivax SA - American Depositary Shares,NASDAQ,103821445.0,898
-PNFP,"Pinnacle Financial Partners, Inc. Common stock",NYSE,103667795.25,899
-LQDA,Liquidia Corporation - Common Stock,NASDAQ,103280793.00000001,900
-FLR,Fluor Corporation Common Stock,NYSE,103083420.0,901
-FUTU,Futu Holdings Limited - American Depositary Shares,NASDAQ,102917810.0,902
-CHRD,Chord Energy Corporation - Common Stock,NASDAQ,102634356.0,903
-NNN,"NNN REIT, Inc. Common Stock",NYSE,102474864.0,904
-BOX,"Box, Inc. Class A Common Stock",NYSE,101979560.0,905
-SYRE,"Spyre Therapeutics, Inc. - Common Stock",NASDAQ,101736670.0,906
-TFX,Teleflex Incorporated Common Stock,NYSE,101513921.28,907
-AGCO,AGCO Corporation Common Stock,NYSE,101283711.08,908
-EMBJ,Embraer S.A. Common Stock,NYSE,101255697.84,909
-ONB,Old National Bancorp - Common Stock,NASDAQ,101123494.0,910
-POWL,"Powell Industries, Inc. - Common Stock",NASDAQ,101056676.00000001,911
-VRNS,"Varonis Systems, Inc. - Common Stock",NASDAQ,101037980.0,912
-KVYO,"Klaviyo, Inc. Series A Common Stock",NYSE,100204859.99999999,913
-VSH,"Vishay Intertechnology, Inc. Common Stock",NYSE,100141438.0,914
-PCVX,"Vaxcyte, Inc. - Common Stock",NASDAQ,100111798.0,915
-SAN,"Banco Santander, S.A. Sponsored ADR (Spain)",NYSE,99916023.0,916
-WEX,WEX Inc. common stock,NYSE,99655972.0,917
-SONY,Sony Group Corporation American Depositary Shares ,NYSE,99434208.0,919
-LUNR,"Intuitive Machines, Inc. - Class A Common Stock",NASDAQ,99046935.0,920
-WHR,Whirlpool Corporation Common Stock,NYSE,98255294.0,921
-ARW,"Arrow Electronics, Inc. Common Stock",NYSE,97904000.0,922
-UPST,"Upstart Holdings, Inc. - Common stock",NASDAQ,97763708.0,923
-VKTX,"Viking Therapeutics, Inc. - Common Stock",NASDAQ,97549101.0,924
-JEF,Jefferies Financial Group Inc. Common Stock,NYSE,97041728.0,925
-BNTX,BioNTech SE - American Depositary Shares,NASDAQ,96849382.0,926
-EGP,"EastGroup Properties, Inc. Common Stock",NYSE,96821375.0,927
-MMED,"MiniMed Group, Inc. - Common Stock",NASDAQ,96730430.99999999,928
-SYNA,Synaptics Incorporated - Common Stock,NASDAQ,96484315.0,930
-RH,RH Common Stock,NYSE,96102250.0,932
-EWBC,"East West Bancorp, Inc. - Common Stock",NASDAQ,96086008.46,933
-PRIM,Primoris Services Corporation Common Stock,NYSE,95918846.0,934
-HLI,"Houlihan Lokey, Inc. Class A Common Stock",NYSE,95346544.0,935
-COKE,"Coca-Cola Consolidated, Inc. - Common Stock",NASDAQ,95317024.0,936
-PENG,"Penguin Solutions, Inc. - Common Stock",NASDAQ,95139857.0,937
-MTN,"Vail Resorts, Inc. Common Stock",NYSE,95121199.0,938
-GRAL,"GRAIL, Inc. - Common Stock",NASDAQ,94998098.0,939
-LNTH,"Lantheus Holdings, Inc. - Common Stock",NASDAQ,94992376.0,940
-WTRG,"Essential Utilities, Inc. Common Stock",NYSE,94640880.6,941
-CGNX,Cognex Corporation - Common Stock,NASDAQ,94244531.03999999,942
-TKR,Timken Company (The) Common Stock,NYSE,94201900.0,943
-LYG,Lloyds Banking Group Plc American Depositary Shares,NYSE,94095750.0,945
-VOYA,"Voya Financial, Inc. Common Stock",NYSE,93979256.0,946
-MOG-A,Moog Inc. Class A Common Stock,NYSE,93929468.0,947
-OGE,OGE Energy Corp Common Stock,NYSE,93852716.0,948
-KGS,"Kodiak Gas Services, Inc. Common Stock",NYSE,93784164.05,949
-CORT,Corcept Therapeutics Incorporated - Common Stock,NASDAQ,93602952.0,950
-WMS,"Advanced Drainage Systems, Inc. Common Stock",NYSE,93484674.0,951
-DHT,"DHT Holdings, Inc.",NYSE,93453871.53,952
-KYMR,"Kymera Therapeutics, Inc. - Common Stock",NASDAQ,93450778.0,953
-BOOT,"Boot Barn Holdings, Inc. Common Stock",NYSE,93215174.0,954
-LEU,Centrus Energy Corp. Class A Common Stock,NYSE,93126222.0,955
-BIO,"Bio-Rad Laboratories, Inc. Class A Common Stock",NYSE,92679048.0,956
-CUBE,CubeSmart Common Shares,NYSE,92363032.0,957
-PCTY,Paylocity Holding Corporation - Common Stock,NASDAQ,92327705.99999999,958
-ZION,Zions Bancorporation N.A. - Common Stock,NASDAQ,92262268.0,959
-ERIC,Ericsson - American Depositary Shares each representing 1 underlying Class B share,NASDAQ,92183994.0,960
-SPXC,"SPX Technologies, Inc. Common Stock",NYSE,92155584.0,961
-VLY,Valley National Bancorp - Common Stock,NASDAQ,92079753.0,962
-OHI,"Omega Healthcare Investors, Inc. Common Stock",NYSE,91839920.58,964
-MSM,"MSC Industrial Direct Company, Inc. Common Stock",NYSE,91549053.68,966
-LECO,"Lincoln Electric Holdings, Inc. - Common Shares",NASDAQ,91401770.0,967
-SITE,"SiteOne Landscape Supply, Inc. Common Stock",NYSE,90911520.0,968
-REXR,"Rexford Industrial Realty, Inc. Common Stock",NYSE,90758052.0,969
-DEO,Diageo plc Common Stock,NYSE,90661923.0,970
-TGTX,"TG Therapeutics, Inc. - Common Stock",NASDAQ,90302949.0,972
-BTDR,Bitdeer Technologies Group - Ordinary Shares,NASDAQ,90261248.0,973
-BCE,"BCE, Inc. Common Stock",NYSE,90176159.39999999,974
-ACI,"Albertsons Companies, Inc. Class A Common Stock",NYSE,90159077.64,975
-CVLT,"Commvault Systems, Inc. - Common Stock",NASDAQ,89992400.0,976
-UBS,UBS Group AG Registered Ordinary Shares,NYSE,89953163.0,977
-TVTX,"Travere Therapeutics, Inc. - Common Stock",NASDAQ,89908055.99999999,978
-RAL,Ralliant Corporation Common Stock,NYSE,89299800.0,979
-SF,Stifel Financial Corporation Common Stock,NYSE,89133660.0,980
-AN,"AutoNation, Inc. Common Stock",NYSE,89003095.99999999,981
-FBIN,"Fortune Brands Innovations, Inc. Common Stock",NYSE,88924685.2,982
-SAIL,"SailPoint, Inc. - Common Stock",NASDAQ,88884670.0,983
-ENS,EnerSys Common Stock,NYSE,88759665.0,984
-HZN,Bright Horizon Energy Corporation Common Stock,NYSE,88541684.0,985
-AEO,"American Eagle Outfitters, Inc. Common Stock",NYSE,88230224.0,986
-CM,Canadian Imperial Bank of Commerce Common Stock,NYSE,88195428.51,987
-CHDN,"Churchill Downs, Incorporated - Common Stock",NASDAQ,87726177.0,988
-ALGM,"Allegro MicroSystems, Inc. - Common Stock",NASDAQ,87524262.0,989
-AYI,Acuity Inc. Common Stock,NYSE,87437856.0,990
-CRUS,"Cirrus Logic, Inc. - Common Stock",NASDAQ,87353394.0,991
-MGY,Magnolia Oil & Gas Corporation Class A Common Stock,NYSE,87344485.8,992
-IBRX,"ImmunityBio, Inc. - Common Stock",NASDAQ,87322005.0,993
-ACM,AECOM Common Stock,NYSE,87318384.7,994
-HR,Healthcare Realty Trust Incorporated Common Stock,NYSE,87133200.0,995
-SOUN,"SoundHound AI, Inc. - Class A Common Stock",NASDAQ,87100680.0,996
-VVV,Valvoline Inc. Common Stock,NYSE,86935055.0,997
-PRMB,Primo Brands Corporation Class A Common Stock,NYSE,86913481.0,998
-MLI,"Mueller Industries, Inc. Common Stock",NYSE,86842008.0,999
-CCK,"Crown Holdings, Inc.",NYSE,86757397.53,1000
+QBTS,D-Wave Quantum Inc. - Common Stock,NASDAQ,195138800.99999997,567
+RY,Royal Bank Of Canada Common Stock,NYSE,192908160.0,569
+OVV,Ovintiv Inc. (DE),NYSE,192307753.0,571
+RGTI,"Rigetti Computing, Inc.  - Common stock",NASDAQ,192208644.0,572
+CORZ,"Core Scientific, Inc. - Common Stock",NASDAQ,191391088.0,573
+CW,Curtiss-Wright Corporation Common Stock,NYSE,191133673.5,574
+INFY,Infosys Limited American Depositary Shares,NYSE,189389617.0,576
+BBIO,"BridgeBio Pharma, Inc. - Common Stock",NASDAQ,189366788.0,577
+BJ,"BJ's Wholesale Club Holdings, Inc. Common Stock",NYSE,188479935.0,580
+CNH,CNH Industrial N.V. Common Shares,NYSE,188095072.0,582
+SMR,NuScale Power Corporation Class A Common Stock,NYSE,187701760.0,583
+CVE,Cenovus Energy Inc Common Stock,NYSE,187290925.99999997,587
+CLF,Cleveland-Cliffs Inc. Common Stock,NYSE,187149008.0,588
+TXRH,"Texas Roadhouse, Inc. - Common Stock",NASDAQ,186812815.96,589
+BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,NYSE,186024384.0,590
+FRO,Frontline Plc Ordinary Shares,NYSE,185747952.39000002,591
+RGEN,Repligen Corporation - Common Stock,NASDAQ,185616951.0,592
+TECK,Teck Resources Ltd Ordinary Shares,NYSE,184230641.0,596
+VIAV,Viavi Solutions Inc. - Common Stock,NASDAQ,183458000.0,598
+TRU,TransUnion Common Stock,NYSE,182964537.0,600
+CART,Maplebear Inc. - Common Stock,NASDAQ,181886540.0,602
+DOCU,"DocuSign, Inc. - Common Stock",NASDAQ,180581520.0,604
+KGC,Kinross Gold Corporation Common Stock,NYSE,179829620.0,607
+SGI,Somnigroup International Inc. Common Stock,NYSE,179354894.24,609
+SIMO,"Silicon Motion Technology Corporation - American Depositary Shares, each representing four ordinary shares",NASDAQ,179317997.32,610
+FROG,JFrog Ltd. - Ordinary shares,NASDAQ,178699160.0,613
+EQNR,Equinor ASA,NYSE,178507340.95999998,614
+IBN,ICICI Bank Limited Common Stock,NYSE,178504312.0,615
+NXT,Nextpower Inc. - Common Stock,NASDAQ,178374438.0,616
+CELH,"Celsius Holdings, Inc. - Common Stock",NASDAQ,177773827.0,618
+AEHR,Aehr Test Systems - Common Stock,NASDAQ,177653316.0,620
+GFS,GlobalFoundries Inc. - Ordinary Share,NASDAQ,176992788.0,621
+ANF,Abercrombie & Fitch Company Common Stock,NYSE,176872842.0,622
+GKOS,Glaukos Corporation Common Stock,NYSE,176213678.00000003,623
+THC,Tenet Healthcare Corporation Common Stock,NYSE,175998328.00000003,624
+SNX,TD SYNNEX Corporation Common Stock,NYSE,175586666.0,626
+AER,AerCap Holdings N.V. Ordinary Shares,NYSE,175289276.4,627
+RRX,Regal Rexnord Corporation Common Stock,NYSE,175245357.0,628
+AS,"Amer Sports, Inc. Ordinary Shares",NYSE,174700460.0,630
+IOT,Samsara Inc. Class A Common Stock,NYSE,172951775.0,633
+GTLB,GitLab Inc. - Class A Common Stock,NASDAQ,172851640.0,634
+AA,Alcoa Corporation Common Stock ,NYSE,171702180.0,635
+BROS,Dutch Bros Inc. Class A Common Stock,NYSE,170986332.0,637
+HNGE,"Hinge Health, Inc. Class A Common Stock",NYSE,170572500.0,638
+AVAV,"AeroVironment, Inc. - Common Stock",NASDAQ,170445120.0,639
+CAVA,"CAVA Group, Inc. Common Stock",NYSE,169652430.0,640
+GSK,GSK plc American Depositary Shares (Each representing two Ordinary Shares),NYSE,169652181.0,641
+KTOS,"Kratos Defense & Security Solutions, Inc. - Common Stock",NASDAQ,169298525.0,642
+ASND,Ascendis Pharma A/S - Ordinary Share,NASDAQ,169150494.0,643
+CP,Canadian Pacific Kansas City Limited Common Shares,NYSE,169123572.0,644
+ICLR,ICON plc - Ordinary Shares,NASDAQ,168809900.0,646
+SEI,"Solaris Energy Infrastructure, Inc. Class A Common Stock",NYSE,168806260.0,647
+ITT,ITT Inc. Common Stock ,NYSE,167548188.0,650
+PAAS,Pan American Silver Corp. Common Stock,NYSE,167184777.99999997,651
+VICR,Vicor Corporation - Common Stock,NASDAQ,166734459.0,652
+XP,XP Inc. - Class A Common Stock,NASDAQ,166522608.0,653
+AG,First Majestic Silver Corp. Ordinary Shares (Canada),NYSE,166369637.79999998,654
+ESTC,Elastic N.V. Ordinary Shares,NYSE,166217436.0,656
+GWRE,"Guidewire Software, Inc. Common Stock",NYSE,166216688.0,657
+OWL,Blue Owl Capital Inc. Class A Common Stock,NYSE,165754640.04,659
+BUD,Anheuser-Busch Inbev SA Sponsored ADR (Belgium),NYSE,165616788.0,660
+VG,"Venture Global, Inc. Class A common stock",NYSE,165177870.0,661
+CAG,"ConAgra Brands, Inc. Common Stock",NYSE,164632678.2,663
+CHKP,Check Point Software Technologies Ltd. - Ordinary Shares,NASDAQ,164606676.0,664
+HLN,Haleon plc American Depositary Shares (Each representing two Ordinary Shares),NYSE,164557272.0,665
+CLSK,"CleanSpark, Inc. - Common Stock",NASDAQ,164520917.0,666
+ZETA,Zeta Global Holdings Corp. Class A Common Stock,NYSE,164399820.0,667
+USAR,"USA Rare Earth, Inc. - Common Stock",NASDAQ,162515265.0,669
+PAYC,"Paycom Software, Inc. Common Stock",NYSE,162457926.70000002,670
+JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ,160308300.0,671
+CHWY,"Chewy, Inc. Class A Common Stock",NYSE,159839406.0,672
+BRK-A,Berkshire Hathaway Inc. Common Stock,NYSE,159740000.0,674
+AMKR,"Amkor Technology, Inc. - Common Stock",NASDAQ,158633241.0,676
+FNV,Franco-Nevada Corporation,NYSE,158183247.75,677
+LYFT,"Lyft, Inc. - Class A Common Stock",NASDAQ,158156778.0,678
+NTNX,"Nutanix, Inc. - Class A Common Stock",NASDAQ,158147901.0,679
+WSO,"Watsco, Inc. Common Stock",NYSE,157068219.0,680
+TRP,TC Energy Corporation Common Stock,NYSE,157043462.28,681
+PCOR,"Procore Technologies, Inc. Common Stock",NYSE,155721060.0,686
+GMAB,Genmab A/S - American Depositary Shares,NASDAQ,155007790.0,687
+RACE,Ferrari N.V. Common Shares,NYSE,152834409.0,691
+HSBC,"HSBC Holdings, plc. Common Stock",NYSE,152723478.57,692
+DY,"Dycom Industries, Inc. Common Stock",NYSE,152330535.0,694
+OSCR,"Oscar Health, Inc. Class A Common Stock",NYSE,151767746.0,695
+TW,Tradeweb Markets Inc. - Class A Common Stock,NASDAQ,151644894.51,696
+AHR,"American Healthcare REIT, Inc. Common Stock",NYSE,151421094.0,697
+TD,Toronto Dominion Bank (The) Common Stock,NYSE,151216329.0,698
+ENPH,"Enphase Energy, Inc. - Common Stock",NASDAQ,151121404.0,699
+CRBG,Corebridge Financial Inc. Common Stock,NYSE,150807342.00000003,701
+RMBS,"Rambus, Inc. - Common Stock",NASDAQ,150587925.0,702
+VFC,V.F. Corporation Common Stock,NYSE,150145992.0,703
+ARMK,Aramark Common Stock,NYSE,149434666.0,704
+MEDP,"Medpace Holdings, Inc. - Common Stock",NASDAQ,149345280.0,705
+CHYM,"Chime Financial, Inc. - Class A Common Stock",NASDAQ,149215585.0,706
+BWXT,"BWX Technologies, Inc. Common Stock",NYSE,148809709.35999998,707
+WING,Wingstop Inc. - Common Stock,NASDAQ,148639409.85,708
+CSL,Carlisle Companies Incorporated Common Stock,NYSE,147718595.97,709
+AMRZ,Amrize Ltd Ordinary Shares,NYSE,147367220.0,711
+QLYS,"Qualys, Inc. - Common Stock",NASDAQ,147264487.0,712
+CAKE,The Cheesecake Factory Incorporated - Common Stock,NASDAQ,146974966.32,714
+ALLY,Ally Financial Inc. Common Stock,NYSE,146886912.0,715
+GFL,"GFL Environmental Inc. Subordinate voting shares, no par value",NYSE,145908770.0,717
+MOH,Molina Healthcare Inc Common Stock,NYSE,145182274.0,720
+RGLD,"Royal Gold, Inc. - Common Stock",NASDAQ,144737674.44,721
+CPB,The Campbell's Company - Common Stock,NASDAQ,144372827.88000003,722
+UNM,Unum Group Common Stock,NYSE,143556744.0,723
+SFM,"Sprouts Farmers Market, Inc. - Common Stock",NASDAQ,143511456.0,724
+DUOL,"Duolingo, Inc. - Class A Common Stock",NASDAQ,143445060.0,725
+CACI,"CACI International, Inc. Class A Common Stock",NYSE,142855512.0,727
+MDGL,"Madrigal Pharmaceuticals, Inc. - Common Stock",NASDAQ,142824708.0,728
+STLA,Stellantis N.V. Common Shares,NYSE,142606210.0,731
+TOL,"Toll Brothers, Inc. Common Stock",NYSE,142347700.0,732
+EPAM,"EPAM Systems, Inc. Common Stock",NYSE,142174078.0,734
+HEI,Heico Corporation Common Stock,NYSE,141634896.0,737
+BAM,Brookfield Asset Management Inc Class A Limited Voting Shares,NYSE,141577590.03,738
+DBX,"Dropbox, Inc. - Class A Common Stock",NASDAQ,141251724.0,739
+OLLI,"Ollie's Bargain Outlet Holdings, Inc. - Common Stock",NASDAQ,141105195.0,740
+VSXY,Victorias Secret & Co. Common Stock ,NYSE,141019514.0,743
+FORM,"FormFactor, Inc. - Common Stock",NASDAQ,140795358.0,744
+COMP,"Compass, Inc. Class A Common Stock",NYSE,140700738.0,745
+AR,Antero Resources Corporation Common Stock,NYSE,140143488.0,746
+AEIS,"Advanced Energy Industries, Inc. - Common Stock",NASDAQ,140130113.03,748
+NYT,New York Times Company (The) Common Stock,NYSE,139633560.0,751
+MHK,"Mohawk Industries, Inc. Common Stock",NYSE,139274824.0,753
+M,Macy's Inc Common Stock,NYSE,139121148.0,754
+JLL,Jones Lang LaSalle Incorporated Common Stock,NYSE,138686550.0,755
+ELF,"e.l.f. Beauty, Inc. Common Stock",NYSE,138622176.0,756
+EXEL,"Exelixis, Inc. - Common Stock",NASDAQ,137524162.0,757
+PURR,Hyperliquid Strategies Inc - Common Stock,NASDAQ,137355990.0,758
+AXSM,"Axsome Therapeutics, Inc. - Common Stock",NASDAQ,137157786.0,759
+CROX,"Crocs, Inc. - Common Stock",NASDAQ,136998395.0,760
+MTCH,"Match Group, Inc. - Common Stock",NASDAQ,136754950.0,761
+EVR,Evercore Inc. Class A Common Stock,NYSE,136735896.7,762
+GAP,"Gap, Inc. (The) Common Stock",NYSE,136506702.0,763
+RBC,RBC Bearings Incorporated Common Stock,NYSE,135338786.0,765
+FCNCA,"First Citizens BancShares, Inc. - Class A Common Stock",NASDAQ,135132832.15,766
+CLH,"Clean Harbors, Inc. Common Stock",NYSE,135080091.0,767
+PRAX,"Praxis Precision Medicines, Inc. - Common Stock",NASDAQ,134782111.0,768
+BWA,BorgWarner Inc. Common Stock,NYSE,134497347.9,769
+RBA,"RB Global, Inc. Common Stock",NYSE,134257420.08,770
+MANH,"Manhattan Associates, Inc. - Common Stock",NASDAQ,133506978.0,771
+NTR,Nutrien Ltd. Common Shares,NYSE,133338792.0,774
+TENB,"Tenable Holdings, Inc. - Common Stock",NASDAQ,133140204.0,776
+GFI,Gold Fields Limited American Depositary Shares,NYSE,132856170.00000001,777
+IOVA,"Iovance Biotherapeutics, Inc. - Common Stock",NASDAQ,132625584.0,778
+SANM,Sanmina Corporation - Common Stock,NASDAQ,132138973.99999999,780
+TTE,TotalEnergies SE Ordinary Shares,NYSE,131893818.22,781
+BMRN,BioMarin Pharmaceutical Inc. - Common Stock,NASDAQ,131770371.0,782
+SNY,Sanofi - American Depositary Shares,NASDAQ,131117844.0,783
+EQH,"Equitable Holdings, Inc. Common Stock",NYSE,131081875.95,784
+BTSG,"BrightSpring Health Services, Inc. - Common Stock",NASDAQ,130635990.0,785
+ESI,Element Solutions Inc. Common Stock,NYSE,130477900.96,786
+ALC,Alcon Inc. Ordinary Shares,NYSE,130254432.0,787
+IONS,"Ionis Pharmaceuticals, Inc. - Common Stock",NASDAQ,129989375.99999999,788
+PFGC,Performance Food Group Company Common Stock,NYSE,129596784.0,789
+NTSK,"Netskope, Inc. - Class A Common Stock",NASDAQ,129166674.0,790
+TCOM,Trip.com Group Limited - American Depositary Shares,NASDAQ,129087010.00000001,791
+BAP,Credicorp Ltd. Common Stock,NYSE,128888658.0,793
+BRKR,Bruker Corporation - Common Stock,NASDAQ,128735374.0,794
+ONC,BeOne Medicines Ltd. - American Depositary Shares,NASDAQ,128633500.0,795
+CNI,Canadian National Railway Company Common Stock,NYSE,128187258.0,797
+FHN,First Horizon Corporation Common Stock,NYSE,128015216.99999999,798
+BAH,Booz Allen Hamilton Holding Corporation Common Stock,NYSE,127939289.4,799
+BLDR,"Builders FirstSource, Inc. Common Stock",NYSE,127828044.0,800
+SUI,"Sun Communities, Inc. Common Stock",NYSE,127706280.0,801
+VSAT,"ViaSat, Inc. - Common Stock",NASDAQ,127468800.0,802
+MUSA,Murphy USA Inc. Common Stock,NYSE,127370081.3,803
+DAR,Darling Ingredients Inc. Common Stock,NYSE,127367350.0,804
+POOL,Pool Corporation - Common Stock,NASDAQ,127164717.5,805
+H,Hyatt Hotels Corporation Class A Common Stock,NYSE,126329049.72999999,808
+RNR,RenaissanceRe Holdings Ltd. Common Stock,NYSE,126186778.0,809
+TAP,Molson Coors Beverage Company Class B Common Stock,NYSE,125439976.0,811
+AUR,"Aurora Innovation, Inc.  - Class A Common Stock",NASDAQ,125325138.0,812
+KMX,CarMax Inc,NYSE,125077470.0,813
+FND,"Floor & Decor Holdings, Inc. Common Stock",NYSE,124877842.0,814
+GGG,Graco Inc. Common Stock,NYSE,124500649.0,815
+FIGR,"Figure Technology Solutions, Inc. - Class A Common Stock",NASDAQ,123682037.00000001,816
+OC,Owens Corning Inc Common Stock New,NYSE,122923419.83,817
+BBD,Banco Bradesco Sa American Depositary Shares,NYSE,122516074.8,818
+FSLY,"Fastly, Inc. - Class A Common Stock",NASDAQ,122258940.00000001,820
+JOBY,"Joby Aviation, Inc. Common Stock",NYSE,121300740.0,822
+RRC,Range Resources Corporation Common Stock,NYSE,121242499.0,823
+TTAN,"ServiceTitan, Inc. - Class A Common Stock",NASDAQ,121203523.0,824
+LTH,"Life Time Group Holdings, Inc. Common Stock",NYSE,121152950.0,825
+VRNS,"Varonis Systems, Inc. - Common Stock",NASDAQ,121069116.0,826
+PL,Planet Labs PBC Class A Common Stock,NYSE,120832544.0,827
+GLXY,Galaxy Digital Inc. - Class A common stock,NASDAQ,120631581.0,828
+AVTR,"Avantor, Inc. Common Stock",NYSE,120501304.0,829
+ELAN,Elanco Animal Health Incorporated Common Stock,NYSE,120444805.0,830
+APG,APi Group Corporation Common Stock,NYSE,119709315.0,831
+NVTS,Navitas Semiconductor Corporation - Common Stock,NASDAQ,119487640.0,832
+MKTX,"MarketAxess Holdings, Inc. - Common Stock",NASDAQ,119450409.82,833
+SOLS,Solstice Advanced Materials Inc. - Common Stock,NASDAQ,119393242.24,834
+CG,The Carlyle Group Inc. - Common Stock,NASDAQ,118747529.99999999,836
+VKTX,"Viking Therapeutics, Inc. - Common Stock",NASDAQ,118679262.0,837
+CCC,CCC Intelligent Solutions Holdings Inc. - Common Stock,NASDAQ,118656840.0,838
+SSNC,"SS&C Technologies Holdings, Inc. - Common Stock",NASDAQ,118615537.6,839
+BBWI,"Bath & Body Works, Inc.",NYSE,118332501.52000001,840
+TPG,TPG Inc. - Class A Common Stock,NASDAQ,117920551.0,841
+MKL,Markel Group Inc. Common Stock,NYSE,117792448.0,842
+BTG,B2Gold Corp Common shares (Canada),NYSE American,117763817.12,843
+AVT,"Avnet, Inc. - Common Stock",NASDAQ,117599573.56000002,844
+EQX,Equinox Gold Corp. Common Shares,NYSE American,116911488.80000001,845
+BCS,Barclays PLC Common Stock,NYSE,116811184.0,846
+CZR,"Caesars Entertainment, Inc. - Common Stock",NASDAQ,116678806.0,847
+NIO,"NIO Inc. American depositary shares, each  representing one Class A ordinary share",NYSE,116272128.0,849
+DK,"Delek US Holdings, Inc. Common Stock",NYSE,115782937.02000001,850
+FLS,Flowserve Corporation Common Stock,NYSE,114788520.00000001,855
+SAIA,"Saia, Inc. - Common Stock",NASDAQ,114606910.0,856
+ALK,"Alaska Air Group, Inc. Common Stock",NYSE,113927085.99999999,857
+RGA,"Reinsurance Group of America, Incorporated Common Stock",NYSE,113727188.96,858
+EHC,Encompass Health Corporation Common Stock,NYSE,113543595.0,859
+EPD,Enterprise Products Partners L.P. Common Stock,NYSE,113413248.0,860
+Z,"Zillow Group, Inc. - Class C Capital Stock",NASDAQ,112849948.0,861
+SIRI,SiriusXM Holdings Inc. - Common Stock,NASDAQ,111694176.0,862
+BB,BlackBerry Limited Common Stock,NYSE,111224660.0,864
+RNG,"RingCentral, Inc. Class A Common Stock",NYSE,111159619.83000001,865
+CYTK,"Cytokinetics, Incorporated - Common Stock",NASDAQ,111102075.0,866
+ELS,"Equity Lifestyle Properties, Inc. Common Stock",NYSE,110409139.8,868
+GMED,"Globus Medical, Inc. Class A Common Stock",NYSE,110276016.0,869
+RS,"Reliance, Inc. Common Stock",NYSE,110180575.0,870
+DTM,"DT Midstream, Inc. Common Stock ",NYSE,110126299.08,871
+QGEN,Qiagen N.V. Common Shares,NYSE,109738550.0,872
+MSGK,MSG Knickerbockers Corp. Class A Common Stock,NYSE,109586594.0,873
+ADC,Agree Realty Corporation Common Stock,NYSE,109468422.00000001,874
+WPC,W. P. Carey Inc. REIT,NYSE,109232123.0,875
+BRZE,"Braze, Inc. - Class A Common Stock",NASDAQ,108787740.0,876
+HBM,Hudbay Minerals Inc. Ordinary Shares (Canada),NYSE,108690489.96000001,877
+LQDA,Liquidia Corporation - Common Stock,NASDAQ,108178065.0,878
+ACHR,Archer Aviation Inc. Class A Common Stock,NYSE,107989680.00000001,879
+PEN,"Penumbra, Inc. Common Stock",NYSE,107478007.0,880
+PNFP,"Pinnacle Financial Partners, Inc. Common stock",NYSE,107277640.0,882
+ARWR,"Arrowhead Pharmaceuticals, Inc. - Common Stock",NASDAQ,107226564.0,883
+FNF,"Fidelity National Financial, Inc. Common Stock",NYSE,107166266.99999999,884
+PENG,"Penguin Solutions, Inc. - Common Stock",NASDAQ,107103000.0,885
+GLPI,"Gaming and Leisure Properties, Inc. - Common Stock",NASDAQ,106937922.00000001,886
+SM,SM Energy Company Common Stock,NYSE,106724554.0,887
+PCVX,"Vaxcyte, Inc. - Common Stock",NASDAQ,106338029.0,889
+CAI,"Caris Life Sciences, Inc. - Common Stock",NASDAQ,106196750.0,890
+TFX,Teleflex Incorporated Common Stock,NYSE,105687803.5,891
+AGI,Alamos Gold Inc. Class A Common Shares,NYSE,105330127.74,893
+NNN,"NNN REIT, Inc. Common Stock",NYSE,105213053.0,894
+BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,NYSE,104275515.0,896
+KVYO,"Klaviyo, Inc. Series A Common Stock",NYSE,104156448.0,897
+RPM,RPM International Inc. Common Stock,NYSE,103930975.56,898
+NEU,NewMarket Corp Common Stock,NYSE,103808154.0,899
+RDW,Redwire Corporation Common Stock,NYSE,103235400.00000001,900
+AMG,"Affiliated Managers Group, Inc. Common Stock",NYSE,102974529.0,901
+CHRD,Chord Energy Corporation - Common Stock,NASDAQ,102938314.8,902
+AGX,"Argan, Inc. Common Stock",NYSE,102765439.99999999,904
+LYG,Lloyds Banking Group Plc American Depositary Shares,NYSE,102474615.0,905
+HZN,Bright Horizon Energy Corporation Common Stock,NYSE,102002935.36,906
+BOX,"Box, Inc. Class A Common Stock",NYSE,101979560.0,908
+EMBJ,Embraer S.A. Common Stock,NYSE,101849377.92,909
+KYMR,"Kymera Therapeutics, Inc. - Common Stock",NASDAQ,101814986.0,910
+SYNA,Synaptics Incorporated - Common Stock,NASDAQ,101702650.0,911
+TGTX,"TG Therapeutics, Inc. - Common Stock",NASDAQ,101276000.0,912
+FUTU,Futu Holdings Limited - American Depositary Shares,NASDAQ,101119293.0,913
+POWL,"Powell Industries, Inc. - Common Stock",NASDAQ,101056676.00000001,914
+KRMN,Karman Holdings Inc. Common Stock,NYSE,100909120.00000001,915
+DAVE,Dave Inc.  - Class A Common Stock,NASDAQ,100829820.0,916
+SONY,Sony Group Corporation American Depositary Shares ,NYSE,100442784.0,917
+EGO,Eldorado Gold Corporation Ordinary Shares,NYSE,100334850.0,918
+ABVX,Abivax SA - American Depositary Shares,NASDAQ,100160084.0,919
+ONB,Old National Bancorp - Common Stock,NASDAQ,99863218.0,920
+NVMI,Nova Ltd. - Ordinary Shares,NASDAQ,99803200.0,921
+EGP,"EastGroup Properties, Inc. Common Stock",NYSE,99715143.0,922
+LUNR,"Intuitive Machines, Inc. - Class A Common Stock",NASDAQ,99506679.0,923
+RH,RH Common Stock,NYSE,99494144.0,924
+BOOT,"Boot Barn Holdings, Inc. Common Stock",NYSE,98379820.0,926
+JEF,Jefferies Financial Group Inc. Common Stock,NYSE,98344674.88000001,927
+WHR,Whirlpool Corporation Common Stock,NYSE,98255294.0,928
+MTN,"Vail Resorts, Inc. Common Stock",NYSE,98046780.0,929
+EWBC,"East West Bancorp, Inc. - Common Stock",NASDAQ,97751400.0,930
+ARW,"Arrow Electronics, Inc. Common Stock",NYSE,97657210.0,931
+COKE,"Coca-Cola Consolidated, Inc. - Common Stock",NASDAQ,97401787.86,932
+WEX,WEX Inc. common stock,NYSE,97238676.0,933
+WTRG,"Essential Utilities, Inc. Common Stock",NYSE,97214635.2,934
+MSM,"MSC Industrial Direct Company, Inc. Common Stock",NYSE,97122620.15,935
+BNTX,BioNTech SE - American Depositary Shares,NASDAQ,96849382.0,936
+MMED,"MiniMed Group, Inc. - Common Stock",NASDAQ,96730430.99999999,937
+MOG-A,Moog Inc. Class A Common Stock,NYSE,95977965.0,939
+OGE,OGE Energy Corp Common Stock,NYSE,95924784.0,940
+PRIM,Primoris Services Corporation Common Stock,NYSE,95918846.0,941
+SYRE,"Spyre Therapeutics, Inc. - Common Stock",NASDAQ,95664316.0,942
+AGCO,AGCO Corporation Common Stock,NYSE,95660232.36,943
+SAN,"Banco Santander, S.A. Sponsored ADR (Spain)",NYSE,95239021.94,944
+SAIL,"SailPoint, Inc. - Common Stock",NASDAQ,95179698.0,945
+ZION,Zions Bancorporation N.A. - Common Stock,NASDAQ,95054980.44,947
+GRAL,"GRAIL, Inc. - Common Stock",NASDAQ,94998098.0,948
+FLR,Fluor Corporation Common Stock,NYSE,94757248.0,949
+CUBE,CubeSmart Common Shares,NYSE,94533696.0,950
+DEO,Diageo plc Common Stock,NYSE,94082386.65,951
+BCE,"BCE, Inc. Common Stock",NYSE,94021629.00000001,952
+HLI,"Houlihan Lokey, Inc. Class A Common Stock",NYSE,93848604.89,953
+CGNX,Cognex Corporation - Common Stock,NASDAQ,93839307.81,954
+TKR,Timken Company (The) Common Stock,NYSE,93672313.95,955
+UPST,"Upstart Holdings, Inc. - Common stock",NASDAQ,93638324.0,956
+DHT,"DHT Holdings, Inc.",NYSE,93453871.53,958
+VOYA,"Voya Financial, Inc. Common Stock",NYSE,93437940.26,959
+WMS,"Advanced Drainage Systems, Inc. Common Stock",NYSE,93328227.24,960
+LNTH,"Lantheus Holdings, Inc. - Common Stock",NASDAQ,93180780.0,961
+AYI,Acuity Inc. Common Stock,NYSE,92901140.67999999,962
+PCTY,Paylocity Holding Corporation - Common Stock,NASDAQ,92810858.0,963
+VLY,Valley National Bancorp - Common Stock,NASDAQ,92611596.0,964
+RAL,Ralliant Corporation Common Stock,NYSE,92531383.99999999,965
+OHI,"Omega Healthcare Investors, Inc. Common Stock",NYSE,92484495.0,966
+VVV,Valvoline Inc. Common Stock,NYSE,92413750.0,967
+VSH,"Vishay Intertechnology, Inc. Common Stock",NYSE,92227889.38,968
+FBIN,"Fortune Brands Innovations, Inc. Common Stock",NYSE,92180449.83,969
+SITE,"SiteOne Landscape Supply, Inc. Common Stock",NYSE,92156958.0,970
+SPXC,"SPX Technologies, Inc. Common Stock",NYSE,92155584.0,971
+AN,"AutoNation, Inc. Common Stock",NYSE,92072442.0,972
+REXR,"Rexford Industrial Realty, Inc. Common Stock",NYSE,91952696.0,973
+MLI,"Mueller Industries, Inc. Common Stock",NYSE,91574907.0,974
+CVLT,"Commvault Systems, Inc. - Common Stock",NASDAQ,91555200.0,975
+CORT,Corcept Therapeutics Incorporated - Common Stock,NASDAQ,91458812.0,976
+ERIC,Ericsson - American Depositary Shares each representing 1 underlying Class B share,NASDAQ,91437506.0,977
+KGS,"Kodiak Gas Services, Inc. Common Stock",NYSE,90950169.6,978
+AEO,"American Eagle Outfitters, Inc. Common Stock",NYSE,90909999.0,979
+TVTX,"Travere Therapeutics, Inc. - Common Stock",NASDAQ,90663840.0,980
+PTGX,"Protagonist Therapeutics, Inc. - Common Stock",NASDAQ,90346890.0,981
+ACI,"Albertsons Companies, Inc. Class A Common Stock",NYSE,90159077.64,982
+LW,"Lamb Weston Holdings, Inc. Common Stock ",NYSE,90051705.0,983
+LECO,"Lincoln Electric Holdings, Inc. - Common Shares",NASDAQ,89443520.4,984
+INIO,INNIO N.V. - Ordinary Shares,NASDAQ,88837000.0,985
+SF,Stifel Financial Corporation Common Stock,NYSE,88814365.5,986
+WH,"Wyndham Hotels & Resorts, Inc. Common Stock ",NYSE,88763052.0,987
+ALGM,"Allegro MicroSystems, Inc. - Common Stock",NASDAQ,88491244.0,988
+PRMB,Primo Brands Corporation Class A Common Stock,NYSE,88472328.0,989
+CCK,"Crown Holdings, Inc.",NYSE,88290688.35000001,990
+SHAK,"Shake Shack, Inc. Class A Common Stock",NYSE,88238540.0,991
+CTRE,"CareTrust REIT, Inc. Common Stock",NYSE,87659658.0,992
+ENS,EnerSys Common Stock,NYSE,87563701.0,993
+CHDN,"Churchill Downs, Incorporated - Common Stock",NASDAQ,87427428.0,994
+CRUS,"Cirrus Logic, Inc. - Common Stock",NASDAQ,87353394.0,995
+SIG,Signet Jewelers Limited Common Shares,NYSE,87230866.0,996
+HR,Healthcare Realty Trust Incorporated Common Stock,NYSE,87133200.0,997
+NTES,"NetEase, Inc. - American Depositary Shares, each representing 5 ordinary shares",NASDAQ,87106778.08,998
+AMH,American Homes 4 Rent Common Shares of Beneficial Interest,NYSE,86960528.0,999
+SMMT,Summit Therapeutics Inc.  - Common Stock,NASDAQ,86960125.5,1000
