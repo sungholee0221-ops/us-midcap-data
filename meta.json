@@ -1,0 +1,8 @@
+{
+  "generated_at": "2027-01-02T14:06:52+00:00",
+  "last_date": "2026-12-31",
+  "tickers": 671,
+  "universe_source": "Wikipedia List of S&P 400 companies + Russell 1000 approx (491; overlap 217)",
+  "failed": [],
+  "notes": "S&P MidCap 400 minus names already in us-market-data (stage A). Current membership (forward use)."
+}
